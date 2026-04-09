@@ -1,0 +1,19 @@
+# Conda environment for prm_planner
+# -----------------------------------
+# Create  : conda env create -f environment.yml
+# Activate: conda activate prm_planner
+# Install : pip install -e .
+name: prm_planner
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - pip
+  - numpy>=1.23
+  - networkx>=2.8
+  - matplotlib>=3.5
+  - pip:
+    - -e .          # install this package in editable mode

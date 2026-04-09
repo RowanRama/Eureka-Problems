@@ -1,0 +1,16 @@
+# Build / packaging
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Outputs
+outputs/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+
